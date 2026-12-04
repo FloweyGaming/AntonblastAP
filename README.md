@@ -21,7 +21,7 @@ AntonblastAP is an [Archipelago Randomizer](https://github.com/ArchipelagoMW/Arc
 ## Required Software
 
 - [The Latest version of the Archipelago Client](https://github.com/ArchipelagoMW/Archipelago/releases)
-- [The Latest version of the ANTONBLAST Archipelago Mod](https://gamebanana.com/mods/XXXXXX) (No Release)
+- [The Latest version of the ANTONBLAST Archipelago Mod](https://gamebanana.com/mods/686523)
 - [The Latest version of the ANTONBLAST APWorld](https://github.com/FloweyGaming/AntonblastAP/releases) (No Release)
 
 ## Setting up your Game
@@ -32,7 +32,7 @@ __This step is very important!__
 
 ## Installing the Mod
 
-> After downloading the Mod from [Gamebanana](https://gamebanana.com/mods/XXXXXX), extract the whole archive in your ANTONBLAST installation folder and using an app called [DeltaPatcher](https://github.com/marco-calautti/DeltaPatcher/releases), patch your unmodified `data.win` file with the `archiblast_v##.xdelta` file.
+> After downloading the Mod from [Gamebanana](https://gamebanana.com/mods/686523), extract the whole archive in your ANTONBLAST installation folder and using an app called [DeltaPatcher](https://github.com/marco-calautti/DeltaPatcher/releases), patch your unmodified `data.win` file with the `archiblast_v##.xdelta` file.
 
 ## Installing the APWorld
 
@@ -96,12 +96,13 @@ A Clean Rewrite of the mod without AI is in progress.
 - [PopTracker Pack](TBD)
 
 # CREDITS
-Mod by [Haero](https://github.com/ishaeromax/)
+Mod by [Haero](https://github.com/ishaeromax)
 
 Sprites by [FloweyGaming/ThunderAux](https://github.com/FloweyGaming)
 
 APWorld by [Skizzers](https://github.com/unsafetyskizzers)
 
-Check Documentation by [Cawis](https://youtube.com/@Cawis8) & [TinMines](https://youtube.com/channel/UCdqgzq1FJMODsDo92HOJleQ)
+Check Documentation & Testing by [Cawis](https://youtube.com/@Cawis8) & [TinMines](https://youtube.com/channel/UCdqgzq1FJMODsDo92HOJleQ)
+[Cowser the Khelinace](https://bsky.app/profile/cowserthekhelinace.bsky.social)
 
 with additional help from [WhimsiEmi](https://gamebanana.com/members/4525817) and [Mitchell Boot](https://github.com/Mitchell1711) from the Pizza Tower Archipelago Integration Team
