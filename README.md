@@ -96,12 +96,10 @@ A Clean Rewrite of the mod without AI is in progress.
 - [PopTracker Pack](TBD)
 
 # CREDITS
-Mod by [Haero](https://github.com/ishaeromax)
+Mod & APWorld by [Haero](https://github.com/ishaeromax)
 
 Sprites by [FloweyGaming/ThunderAux](https://github.com/FloweyGaming)
 
-APWorld by [Skizzers](https://github.com/unsafetyskizzers)
-
 Check Documentation & Testing by [Cawis](https://youtube.com/@Cawis8),  [TinMines](https://youtube.com/channel/UCdqgzq1FJMODsDo92HOJleQ) & [Cowser the Khelinace](https://bsky.app/profile/cowserthekhelinace.bsky.social)
 
-with additional help from [WhimsiEmi](https://gamebanana.com/members/4525817) and [Mitchell Boot](https://github.com/Mitchell1711) from the Pizza Tower Archipelago Integration Team
+with additional help from [WhimsiEmi](https://gamebanana.com/members/4525817), [Skizzers](https://github.com/unsafetyskizzers) and [Mitchell Boot](https://github.com/Mitchell1711) from the Pizza Tower Archipelago Integration Team
