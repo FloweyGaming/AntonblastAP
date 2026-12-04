@@ -86,12 +86,19 @@ Togglables
 > - Ring Link
 > - 25k Chips' Colors matches Item Type
 
+# AI USAGE DISCLOSURE
+This  was made with small help of Generative AI in only parts of the Mod and the APWorld.
+
+A Clean Rewrite of the mod without AI is in progress.
+
 # EXTRAS
 
 - [PopTracker Pack](TBD)
 
 # CREDITS
-Mod by [FloweyGaming/ThunderAux](https://github.com/FloweyGaming)
+Mod by [Haero](https://github.com/ishaeromax/)
+
+Sprites by [FloweyGaming/ThunderAux](https://github.com/FloweyGaming)
 
 APWorld by [Skizzers](https://github.com/unsafetyskizzers)
 
